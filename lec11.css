@@ -1,0 +1,152 @@
+/* RESET + GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* MAIN BACKGROUND FOR PAGE TOP (SAME AS HOME PAGE) */
+.one {
+    inline-size: 100%;
+    min-block-size: 40vh;
+    background-image: linear-gradient(rgba(9,0,77,0.65),rgba(9,0,77,0.65)),
+    url(../images/pexels-dylan-bueltel-2262759-4010649.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 10px 8%;
+}
+
+/* NAVBAR */
+nav {
+    inline-size: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.logo {
+    inline-size: 180px;
+    cursor: pointer;
+}
+
+/* NAV LINKS */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding-inline-end: 60px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+/* NAV HOVER EFFECT */
+nav ul li a:hover {
+    color: #f5168d;
+    text-shadow: 0px 0px 5px #f5168d;
+}
+
+/* BUTTON */
+.btn {
+    display: flex;
+    align-items: center;
+    padding: 7px 20px;
+    background-color: #f5168d;
+    color: #fff;
+    border-radius: 5px;
+    border: 0;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn img {
+    inline-size: 25px;
+    margin-inline-end: 8px;
+}
+
+/* BUTTON HOVER */
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #ff2da3;
+}
+
+/* =======================
+      FEATURES SECTION
+   ======================= */
+.features-section {
+    text-align: center;
+    padding: 60px 5%;
+    background-color: #f5f5f5;
+}
+
+.features-section h1 {
+    font-size: 45px;
+    margin-block-end: 40px;
+    font-weight: 700;
+}
+
+/* FEATURE CARDS */
+.features-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: white;
+    inline-size: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* CARD HOVER EFFECT */
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.25);
+}
+
+.feature-card img {
+    inline-size: 100%;
+    block-size: 220px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.feature-card h2 {
+    margin: 15px 0 10px;
+    font-size: 22px;
+}
+
+.feature-card p {
+    font-size: 16px;
+    color: #333;
+}
+
+/* =======================
+      RESPONSIVE DESIGN
+   ======================= */
+@media (max-width: 780px) {
+    nav ul {
+        display: none;
+    }
+
+    .btn {
+        padding: 6px 15px;
+    }
+}
+
+@media (max-width: 500px) {
+    .feature-card {
+        inline-size: 100%;
+    }
+}

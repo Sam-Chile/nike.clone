@@ -1,0 +1,187 @@
+/* RESET + GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* SAME NAVBAR STYLE AS OTHER PAGES */
+.one {
+    inline-size: 100%;
+    min-block-size: 45vh;
+    background-image: linear-gradient(rgba(9,0,77,0.65), rgba(9,0,77,0.65)),
+    url(https://images.unsplash.com/photo-1517849845537-4d257902454a?w=1200);
+  
+    background-position: center;
+    padding: 10px 8%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    inline-size: 180px;
+    cursor: pointer;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding-inline-end: 60px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f5168d;
+    text-shadow: 0px 0px 5px #f5168d;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    padding: 7px 20px;
+    background-color: #f5168d;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn img {
+    inline-size: 25px;
+    margin-inline-end: 8px;
+}
+
+/* HEADER TEXT */
+.about-header {
+    margin-block-start: 60px;
+    text-align: center;
+    color: white;
+}
+
+.about-header h1 {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.about-header p {
+    font-size: 22px;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 35px;
+    margin-block-end: 15px;
+}
+
+.about-section p {
+    inline-size: 70%;
+    margin: auto;
+    font-size: 18px;
+    color: #444;
+    line-height: 1.7;
+}
+
+/* MISSION - VISION */
+.mission-vision {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 8%;
+    flex-wrap: wrap;
+}
+
+.mv-card {
+    background: white;
+    inline-size: 330px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.mv-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.mv-card h3 {
+    margin-block-end: 10px;
+    font-size: 24px;
+}
+
+.mv-card p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* TEAM SECTION */
+.team-section {
+    text-align: center;
+    padding: 50px 8%;
+    background: #f7f7f7;
+}
+
+.team-section h2 {
+    font-size: 35px;
+    margin-block-end: 30px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.team-card {
+    inline-size: 260px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+}
+
+.team-card img {
+    inline-size: 100%;
+    block-size: 260px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.team-card h3 {
+    margin-block-start: 15px;
+    font-size: 22px;
+}
+
+.team-card p {
+    color: #666;
+}

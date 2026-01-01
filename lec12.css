@@ -1,0 +1,153 @@
+/* RESET + GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* SAME NAVBAR STYLE */
+.one {
+    inline-size: 100%;
+    background-image: linear-gradient(rgba(9,0,77,0.65), rgba(9,0,77,0.65)),
+    url(../images/pexels-dylan-bueltel-2262759-4010649.jpg);
+   
+    background-position: center;
+    padding: 10px 8%;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    inline-size: 180px;
+    cursor: pointer;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding-inline-end: 60px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #f5168d;
+    text-shadow: 0px 0px 5px #f5168d;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    padding: 7px 20px;
+    background-color: #f5168d;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn img {
+    inline-size: 25px;
+    margin-inline-end: 8px;
+}
+
+/* MARQUEE OFFER */
+.offer-banner {
+    background: #ff3b7a;
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+    margin-block-start: 10px;
+    font-weight: bold;
+}
+
+/* PRODUCT SECTION */
+.products-section {
+    text-align: center;
+    padding: 40px 8%;
+    background: #f7f7f7;
+}
+
+.products-section h1 {
+    font-size: 40px;
+    margin-block-end: 20px;
+    font-weight: 700;
+}
+
+/* PRODUCT GRID */
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+/* PRODUCT CARD */
+.product-card {
+    background: #fff;
+    inline-size: 280px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.product-card img {
+    inline-size: 100%;
+    block-size: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* HOVER EFFECT */
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* PRODUCT TEXT */
+.product-card h2 {
+    margin-block-start: 15px;
+    font-size: 22px;
+}
+
+.product-card p {
+    margin: 10px 0;
+    font-size: 20px;
+    color: #444;
+    font-weight: 600;
+}
+
+/* BUY BUTTON */
+.buy-btn {
+    inline-size: 100%;
+    background: #f5168d;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background: #ff2da3;
+    transform: scale(1.05);
+}
